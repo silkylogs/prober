@@ -22,6 +22,10 @@ main.c:83:1: Summary: One or more tests failed
 ```
 */
 
+#include <stdbool.h>
+#include <stdint.h>
+#include <stdio.h>
+
 #ifndef PROBER_2025_11_08_H
 #define PROBER_2025_11_08_H
 
