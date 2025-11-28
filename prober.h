@@ -26,8 +26,8 @@ main.c:83:1: Summary: One or more tests failed
 #include <stdint.h>
 #include <stdio.h>
 
-#ifndef PROBER_2025_11_08_H
-#define PROBER_2025_11_08_H
+#ifndef PROBER_2025_11_28_H
+#define PROBER_2025_11_28_H
 
 #define PROBER_LEVEL_LOG(LEVEL, PRINTF_FMT_STR, ...) \
 	printf("%s:%d:1: " LEVEL ": " PRINTF_FMT_STR, __FILE__, __LINE__, __VA_ARGS__)
