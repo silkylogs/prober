@@ -1,1 +1,2 @@
-clang prober.c -c -o prober.o -Wmost
+clang ./prober.c -c -o prober.o -Wmost
+
